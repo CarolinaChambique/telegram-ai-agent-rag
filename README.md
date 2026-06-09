@@ -22,7 +22,8 @@ Proyecto realizado durante la Inmersión de Agentes de IA de Oracle Next Educati
 
 ## 🧠 Arquitectura del flujo
 
-![Workflow](screenshots/workflow.png)
+![Workflow](screenshots/workflow.png.png)
+
 ## 💬 Ejemplo funcionando en Telegram
 
-![Telegram Bot](screenshots/telegram-chat.png)
+![Telegram Bot](screenshots/telegram-chat.png.png)
