@@ -24,6 +24,15 @@ Proyecto realizado durante la Inmersión de Agentes de IA de Oracle Next Educati
 
 ![Workflow](screenshots/workflow.png.png)
 
+### Tecnologías utilizadas
+
+- n8n
+- Telegram Bot API
+- PostgreSQL
+- Cohere Embeddings
+- Vector Store
+- RAG (Retrieval-Augmented Generation)
+
 ## 💬 Ejemplo funcionando en Telegram
 
 ![Telegram Bot](screenshots/telegram-chat.png.png)
